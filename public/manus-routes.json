@@ -1,0 +1,1 @@
+{"routes":[{"path":"/login","title":"Login SAHABIZ"},{"path":"/","title":"Dashboard HRD"},{"path":"/m/:slug","title":"Modul HRD"},{"path":"/slip/:id/print","title":"Cetak Slip Gaji"}]}
